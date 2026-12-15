@@ -1,0 +1,34 @@
+report/README.md
+  s_d28e1d15a94072::t_8d49d73fa02f85 5-8
+  s_d28e1d15a94072::t_e2e02d125bec77 11
+run-complete/README.md
+  s_d28e1d15a94072::t_8d49d73fa02f85 5-8
+  s_d28e1d15a94072::t_c0fad56436ea24 11
+run-create/README.md
+  s_d28e1d15a94072::t_8d49d73fa02f85 5-8
+  s_d28e1d15a94072::t_532d6b6a3dc655 11
+env-create/README.md
+  s_d28e1d15a94072::t_8d49d73fa02f85 5-8
+  s_d28e1d15a94072::t_cd2ccac686a71b 11
+milestone-create/README.md
+  s_d28e1d15a94072::t_8d49d73fa02f85 5-8
+  s_d28e1d15a94072::t_3beb46f5744a05 11
+readme.md
+  s_d28e1d15a94072::t_8d49d73fa02f85 9-55
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "efa5990b220607c3b31a64e5621ac8ff911f206c",
+  "prompts": {},
+  "sessions": {
+    "s_d28e1d15a94072": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "2a796ea2-8210-469e-a07d-8fe8a652e1d3",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Dmitrii Gridnev <dgridnev@qase.io>"
+    }
+  }
+}
