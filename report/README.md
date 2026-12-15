@@ -2,7 +2,12 @@
 
 Report test results to Qase TMS from JUnit, Qase, XCTest and Allure test reports.
 
+## Requirements
+
+This is a Docker container action: it runs only on Linux runners (`x64` or `arm64`), and self-hosted runners must have Docker installed. See [Requirements](https://github.com/qase-tms/gh-actions#requirements) for details and a workaround for Windows and macOS runners.
+
 ## Inputs
+
 
 ### token
 
